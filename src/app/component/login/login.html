@@ -1,2 +1,10 @@
 <h1>its working "login"</h1>
+<ul class="list-group">
+  <li class="list-group-item" [class.active]="isActive">HTML</li>
+  <li class="list-group-item" [class.active]="isActive">CSS</li>
+  <li class="list-group-item">JS</li>
+  <button class="btn btn-primary" [style.background-color]="isActive? 'blue' : 'yellow'" (click)="test($event)">TEST </button>
+
+  <input type="text" (blur)="test($event)">
+</ul><br><br>
   <app-register></app-register>

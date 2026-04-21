@@ -6,4 +6,10 @@ import { Component } from '@angular/core';
   templateUrl: './login.html',
   styleUrl: './login.css',
 })
-export class Login {}
+export class Login {
+  isActive: boolean = true;
+  test(e:any){
+    this.isActive = !this.isActive;
+    console.log(e);
+  }
+}
